@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=1280, height=720, initial-scale=1.0" name="viewport"/>
+<title>Q&amp;A</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;family=Lora:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        wine: {
+                            800: '#8B2635',
+                            700: '#A0374F',
+                            900: '#5A1A22',
+                            50: '#FDF2F4',
+                            100: '#FCE7EB',
+                            200: '#F8D3D9'
+                        },
+                        beige: {
+                            100: '#FDFBF7',
+                            200: '#F5E6D3',
+                            300: '#E8D5C4',
+                            400: '#D6C0A8',
+                            500: '#C4AB8E'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        academic: ['Lora', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="w-[1280px] h-[720px] bg-beige-100 text-gray-800 overflow-hidden relative flex flex-col justify-center items-center">
+<!-- Background Abstract Elements -->
+<div class="absolute inset-0 z-0 overflow-hidden">
+<!-- Large Circle Top Right -->
+<div class="absolute -top-[200px] -right-[200px] w-[600px] h-[600px] rounded-full border-[60px] border-beige-200 opacity-40"></div>
+<!-- Small Circle Bottom Left -->
+<div class="absolute -bottom-[100px] -left-[100px] w-[400px] h-[400px] rounded-full bg-wine-50 opacity-60"></div>
+<!-- Decorative Lines -->
+<div class="absolute top-1/2 left-0 w-full h-[1px] bg-beige-300 transform -translate-y-1/2 z-0"></div>
+</div>
+<!-- Main Content Container -->
+<div class="relative z-10 flex flex-col items-center max-w-4xl text-center">
+<!-- Large Icon Container -->
+<div class="mb-10 relative">
+<div class="w-32 h-32 rounded-full bg-wine-800 flex items-center justify-center shadow-xl border-4 border-white relative z-10 animate-pulse">
+<i class="fas fa-question text-6xl text-beige-100"></i>
+</div>
+<!-- Decorative Rings behind icon -->
+<div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-40 h-40 rounded-full border-2 border-wine-200 z-0"></div>
+<div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-52 h-52 rounded-full border border-wine-100 z-0 border-dashed"></div>
+</div>
+<!-- Main Heading -->
+<h1 class="text-7xl font-serif font-bold text-wine-900 mb-6 tracking-tight">Questions?</h1>
+<!-- Subheading / Thank You -->
+<p class="text-2xl font-academic text-gray-700 italic mb-10 max-w-2xl leading-relaxed">
+            Thank you for your attention.
+        </p>
+<!-- Discussion Points Box -->
+<div class="bg-white px-10 py-8 rounded-xl shadow-md border-t-4 border-wine-800 w-full max-w-3xl transform transition-transform hover:-translate-y-1 duration-300">
+<p class="text-sm font-sans font-bold text-wine-800 uppercase tracking-widest mb-4">I'm happy to discuss</p>
+<div class="flex justify-between items-center text-left gap-6">
+<div class="flex items-center gap-3 flex-1 p-3 rounded-lg hover:bg-beige-100 transition-colors">
+<div class="w-10 h-10 rounded-full bg-wine-50 text-wine-800 flex items-center justify-center shrink-0">
+<i class="fas fa-drafting-compass"></i>
+</div>
+<div>
+<p class="font-bold text-gray-800">Design Choices</p>
+<p class="text-xs text-gray-500 mt-0.5">Architecture &amp; UX decisions</p>
+</div>
+</div>
+<div class="w-[1px] h-12 bg-gray-200"></div>
+<div class="flex items-center gap-3 flex-1 p-3 rounded-lg hover:bg-beige-100 transition-colors">
+<div class="w-10 h-10 rounded-full bg-wine-50 text-wine-800 flex items-center justify-center shrink-0">
+<i class="fas fa-balance-scale"></i>
+</div>
+<div>
+<p class="font-bold text-gray-800">Trade-offs</p>
+<p class="text-xs text-gray-500 mt-0.5">Latency vs. Complexity</p>
+</div>
+</div>
+<div class="w-[1px] h-12 bg-gray-200"></div>
+<div class="flex items-center gap-3 flex-1 p-3 rounded-lg hover:bg-beige-100 transition-colors">
+<div class="w-10 h-10 rounded-full bg-wine-50 text-wine-800 flex items-center justify-center shrink-0">
+<i class="fas fa-chart-pie"></i>
+</div>
+<div>
+<p class="font-bold text-gray-800">Evaluation</p>
+<p class="text-xs text-gray-500 mt-0.5">User testing &amp; feedback</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Contact Info / Name -->
+<div class="mt-12 flex flex-col items-center">
+<p class="font-serif font-bold text-wine-900 text-lg">Abdelhamid Elgendy</p>
+<p class="font-sans text-gray-500 text-sm">Bachelor Thesis Defense · 2025</p>
+</div>
+</div>
+<!-- Bottom Footer Strip -->
+<div class="absolute bottom-0 left-0 w-full h-2 bg-gradient-to-r from-wine-800 via-wine-700 to-wine-800"></div>
+</body>
+</html>

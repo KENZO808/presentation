@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=1280, height=720, initial-scale=1.0" name="viewport"/>
+<title>Live Demo - PrepAI</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;family=Lora:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    wine: {
+                        800: '#8B2635',
+                        700: '#A0374F',
+                        900: '#5A1A22',
+                        50: '#FDF2F4',
+                        100: '#FCE7EB',
+                        200: '#F8D3D9'
+                    },
+                    beige: {
+                        100: '#FDFBF7',
+                        200: '#F5E6D3',
+                        300: '#E8D5C4',
+                        400: '#D6C0A8',
+                        500: '#C4AB8E'
+                    },
+                    gold: '#C9A96E'
+                },
+                fontFamily: {
+                    serif: ['Playfair Display', 'serif'],
+                    sans: ['Inter', 'sans-serif'],
+                    academic: ['Lora', 'serif']
+                }
+            }
+        }
+    }
+</script>
+<style>
+    @keyframes blink {
+        0%   { opacity: 1; }
+        50%  { opacity: 0.4; }
+        100% { opacity: 1; }
+    }
+    @keyframes pulse {
+        0%   { transform: scale(1); }
+        50%  { transform: scale(1.1); }
+        100% { transform: scale(1); }
+    }
+    .record-dot { animation: blink 1.5s infinite; }
+    .fire-icon  { animation: pulse 2s infinite; display: inline-block; }
+</style>
+</head>
+<body class="w-[1280px] h-[720px] bg-beige-100 text-gray-800 overflow-hidden relative flex flex-col">
+
+<!-- Top Header Bar -->
+<div class="w-full h-[100px] bg-wine-800 relative flex items-center px-16 z-20 shadow-md flex-shrink-0">
+    <!-- Abstract Pattern -->
+    <div class="absolute top-0 right-0 w-[400px] h-full opacity-10 mix-blend-screen overflow-hidden">
+        <svg fill="none" height="100%" viewBox="0 0 400 120" width="100%" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 60 Q 150 10 250 60 T 450 60" fill="none" stroke="white" stroke-width="2"></path>
+            <circle cx="100" cy="90" fill="white" opacity="0.4" r="10"></circle>
+            <circle cx="300" cy="30" fill="white" opacity="0.6" r="15"></circle>
+        </svg>
+    </div>
+    <div class="flex flex-col z-10">
+        <h1 class="text-4xl font-serif font-bold text-beige-100 mb-1">
+            Live Demo
+        </h1>
+        <div class="flex items-center gap-2">
+            <div class="w-12 h-0.5 bg-beige-200 opacity-60"></div>
+            <p class="text-beige-200 font-sans text-sm font-light tracking-wide uppercase">PrepAI Application Walkthrough</p>
+        </div>
+    </div>
+    <!-- Live Badge -->
+    <div class="absolute right-32 top-1/2 -translate-y-1/2 bg-red-500 text-white px-4 py-2 rounded-full font-sans font-bold text-sm flex items-center gap-2 shadow-lg">
+        <div class="record-dot w-2.5 h-2.5 bg-white rounded-full"></div>
+        LIVE SESSION
+    </div>
+    <!-- Page Number -->
+    <div class="absolute right-16 top-1/2 -translate-y-1/2 text-wine-900 bg-beige-200 w-12 h-12 rounded-full flex items-center justify-center font-serif font-bold text-xl shadow-lg border-2 border-wine-700">
+        11
+    </div>
+</div>
+
+<!-- Main Content -->
+<div class="flex-1 flex items-center px-14 gap-10 bg-beige-100 relative overflow-hidden">
+
+    <!-- Background decoration -->
+    <div class="absolute bottom-[-80px] right-[-80px] w-72 h-72 rounded-full border-[32px] border-yellow-300 opacity-5 pointer-events-none"></div>
+
+    <!-- Video / Demo Area -->
+    <div class="flex-1 h-[500px] bg-white rounded-2xl border-2 border-beige-300 shadow-xl flex flex-col overflow-hidden">
+        <!-- Browser chrome bar -->
+        <div class="h-10 bg-slate-100 border-b border-beige-300 flex items-center px-4 gap-2 flex-shrink-0">
+            <div class="w-3 h-3 rounded-full bg-red-400"></div>
+            <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+            <div class="w-3 h-3 rounded-full bg-green-400"></div>
+            <div class="flex-1 h-6 bg-white rounded border border-beige-300 ml-2"></div>
+        </div>
+        <!-- Video player -->
+        <div class="flex-1 bg-black flex items-center justify-center relative">
+            <video
+                class="w-full h-full object-contain"
+                controls
+                preload="none"
+                src=""
+                data-src="../PrepAI-Live_Demo (1).mp4"
+            >
+                Your browser does not support the video tag.
+            </video>
+            <!-- Overlay shown before user loads the video -->
+            <div id="video-placeholder" class="absolute inset-0 flex flex-col items-center justify-center bg-gray-900 text-center">
+                <i class="fas fa-play-circle text-6xl text-beige-300 mb-4 opacity-60"></i>
+                <p class="text-beige-200 font-serif text-xl font-semibold">See PrepAI in Action</p>
+                <button id="load-video-btn" class="mt-4 px-4 py-2 rounded-full bg-wine-800 text-beige-100 text-sm font-sans font-semibold hover:bg-wine-700 transition-colors">
+                    Load and Play Demo
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Info Panel -->
+    <div class="w-[300px] flex flex-col gap-5 flex-shrink-0">
+        <div>
+            <p class="font-sans font-bold text-sm uppercase tracking-widest text-gray-900 border-b-2 border-gray-900 pb-2 mb-4">I will demonstrate:</p>
+        </div>
+        <div class="flex flex-col gap-4">
+            <!-- Item -->
+            <div class="flex items-center bg-white px-5 py-4 rounded-xl shadow-sm border-l-4 border-wine-800 hover:shadow-md hover:translate-x-1 transition-all duration-200 cursor-default">
+                <div class="w-9 h-9 rounded-full bg-beige-100 flex items-center justify-center text-wine-800 mr-4 flex-shrink-0">
+                    <i class="fas fa-columns text-sm"></i>
+                </div>
+                <span class="font-sans font-semibold text-gray-800">User Dashboard</span>
+            </div>
+            <!-- Item -->
+            <div class="flex items-center bg-white px-5 py-4 rounded-xl shadow-sm border-l-4 border-wine-800 hover:shadow-md hover:translate-x-1 transition-all duration-200 cursor-default">
+                <div class="w-9 h-9 rounded-full bg-beige-100 flex items-center justify-center text-wine-800 mr-4 flex-shrink-0">
+                    <i class="fas fa-wand-magic-sparkles text-sm"></i>
+                </div>
+                <span class="font-sans font-semibold text-gray-800">Generate Interview</span>
+            </div>
+            <!-- Item -->
+            <div class="flex items-center bg-white px-5 py-4 rounded-xl shadow-sm border-l-4 border-wine-800 hover:shadow-md hover:translate-x-1 transition-all duration-200 cursor-default">
+                <div class="w-9 h-9 rounded-full bg-beige-100 flex items-center justify-center text-wine-800 mr-4 flex-shrink-0">
+                    <i class="fas fa-microphone-alt text-sm"></i>
+                </div>
+                <span class="font-sans font-semibold text-gray-800">Live AI Session</span>
+            </div>
+            <!-- Item -->
+            <div class="flex items-center bg-white px-5 py-4 rounded-xl shadow-sm border-l-4 border-wine-800 hover:shadow-md hover:translate-x-1 transition-all duration-200 cursor-default">
+                <div class="w-9 h-9 rounded-full bg-beige-100 flex items-center justify-center text-wine-800 mr-4 flex-shrink-0">
+                    <i class="fas fa-chart-line text-sm"></i>
+                </div>
+                <span class="font-sans font-semibold text-gray-800">Automated Feedback</span>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- Footer -->
+<div class="h-12 border-t border-beige-300 flex items-center justify-between px-16 bg-beige-100/80 backdrop-blur-sm z-20 flex-shrink-0">
+    <p class="text-xs font-sans text-gray-500">AI-Driven Video Call System for Job Interview Preparation</p>
+    <p class="text-xs font-sans text-gray-500">Abdelhamid Elgendy</p>
+</div>
+
+<script>
+    // Load the large video file only when the user asks for it.
+    const video = document.querySelector('video');
+    const placeholder = document.getElementById('video-placeholder');
+    const loadBtn = document.getElementById('load-video-btn');
+
+    loadBtn.addEventListener('click', async () => {
+        if (!video.getAttribute('src')) {
+            video.setAttribute('src', video.dataset.src);
+            video.load();
+        }
+        placeholder.style.display = 'none';
+
+        try {
+            await video.play();
+        } catch (error) {
+            // If autoplay is blocked, controls remain available for manual play.
+        }
+    });
+</script>
+
+</body>
+</html>

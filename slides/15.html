@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=1280, height=720, initial-scale=1.0" name="viewport"/>
+<title>Business Impact</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;family=Lora:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    wine: {
+                        800: '#8B2635',
+                        700: '#A0374F',
+                        900: '#5A1A22',
+                        50: '#FDF2F4',
+                        100: '#FCE7EB',
+                        200: '#F8D3D9'
+                    },
+                    beige: {
+                        100: '#FDFBF7',
+                        200: '#F5E6D3',
+                        300: '#E8D5C4',
+                        400: '#D6C0A8'
+                    }
+                },
+                fontFamily: {
+                    serif: ['Playfair Display', 'serif'],
+                    sans: ['Inter', 'sans-serif'],
+                    academic: ['Lora', 'serif']
+                }
+            }
+        }
+    }
+</script>
+</head>
+<body class="w-[1280px] h-[720px] bg-beige-100 text-gray-800 overflow-hidden relative flex flex-col">
+
+<!-- Top Header Bar -->
+<div class="w-full h-[120px] bg-wine-800 relative flex items-center px-16 z-20 shadow-md flex-shrink-0">
+    <div class="absolute top-0 right-0 w-[400px] h-full opacity-10 mix-blend-screen overflow-hidden">
+        <svg fill="none" height="100%" viewBox="0 0 400 120" width="100%" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 60 Q 150 10 250 60 T 450 60" fill="none" stroke="white" stroke-width="2"></path>
+            <circle cx="100" cy="90" fill="white" opacity="0.4" r="10"></circle>
+            <circle cx="300" cy="30" fill="white" opacity="0.6" r="15"></circle>
+        </svg>
+    </div>
+    <div class="flex flex-col z-10">
+        <h1 class="text-4xl font-serif font-bold text-beige-100 mb-1">Business Impact &amp; ROI</h1>
+        <div class="flex items-center gap-2">
+            <div class="w-12 h-0.5 bg-beige-200 opacity-60"></div>
+            <p class="text-beige-200 font-sans text-sm font-light tracking-wide uppercase">Cost Analysis &amp; Return on Investment</p>
+        </div>
+    </div>
+    <div class="absolute right-16 top-1/2 -translate-y-1/2 text-wine-900 bg-beige-200 w-12 h-12 rounded-full flex items-center justify-center font-serif font-bold text-xl shadow-lg border-2 border-wine-700">
+        15
+    </div>
+</div>
+
+<!-- Main Content -->
+<div class="flex-1 px-16 py-8 flex flex-col gap-6 relative overflow-hidden">
+
+    <!-- Background blobs -->
+    <div class="absolute top-0 right-0 w-[400px] h-[400px] bg-beige-200 rounded-full blur-3xl opacity-40 pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-wine-800 rounded-full blur-[120px] opacity-5 pointer-events-none"></div>
+
+    <!-- STATS ROW -->
+    <div class="grid grid-cols-3 gap-6 relative z-10">
+        <div class="bg-white p-5 rounded-2xl shadow-sm border border-beige-300">
+            <p class="text-xs font-sans font-semibold uppercase tracking-wider text-gray-500 mb-1">Avg Hiring Time</p>
+            <p class="text-3xl font-serif font-bold text-wine-800">55 days</p>
+        </div>
+        <div class="bg-white p-5 rounded-2xl shadow-sm border border-beige-300">
+            <p class="text-xs font-sans font-semibold uppercase tracking-wider text-gray-500 mb-1">CV Screening Time</p>
+            <p class="text-3xl font-serif font-bold text-wine-800">23 hours</p>
+        </div>
+        <div class="bg-white p-5 rounded-2xl shadow-sm border border-beige-300">
+            <p class="text-xs font-sans font-semibold uppercase tracking-wider text-gray-500 mb-1">Manager Hourly Cost</p>
+            <p class="text-3xl font-serif font-bold text-wine-800">€43 / hour</p>
+        </div>
+    </div>
+
+    <!-- CALCULATION SECTION -->
+    <div class="grid grid-cols-2 gap-6 relative z-10">
+        <div class="bg-white p-6 rounded-2xl shadow-sm border-l-4 border-wine-800">
+            <h2 class="font-serif font-bold text-lg text-wine-900 mb-3">Manual Hiring Cost</h2>
+            <p class="font-sans text-sm text-gray-600 mb-1">23 hours screening per hire</p>
+            <p class="font-sans text-sm text-gray-600 mb-4">× €43/hour</p>
+            <p class="font-serif text-3xl font-bold text-gray-900">≈ €989 per hire</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-sm border-l-4 border-wine-700">
+            <h2 class="font-serif font-bold text-lg text-wine-900 mb-3">With PrepAI</h2>
+            <p class="font-sans text-sm text-gray-600 mb-1">AI reduces time by ~50%</p>
+            <p class="font-sans text-sm text-gray-600 mb-4">≈ 11 hours saved</p>
+            <p class="font-serif text-3xl font-bold text-green-700">≈ €473 saved / hire</p>
+        </div>
+    </div>
+
+    <!-- ROI BANNER -->
+    <div class="bg-wine-800 text-beige-100 px-8 py-5 rounded-2xl shadow-lg text-center relative z-10">
+        <p class="font-sans text-xs uppercase tracking-widest text-beige-200 mb-1">Annual Impact (10 hires)</p>
+        <p class="font-serif text-4xl font-bold mb-1">€4,730+ Saved</p>
+        <p class="font-sans text-sm text-beige-200 opacity-80">Subscription cost: €600/year → Net positive ROI</p>
+    </div>
+
+</div>
+
+<!-- Footer -->
+<div class="h-12 border-t border-beige-300 flex items-center justify-between px-16 bg-beige-100/80 backdrop-blur-sm z-20 flex-shrink-0">
+    <p class="text-xs font-sans text-gray-500">AI-Driven Video Call System for Job Interview Preparation</p>
+    <p class="text-xs font-sans text-gray-500">Abdelhamid Elgendy</p>
+</div>
+
+</body>
+</html>

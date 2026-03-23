@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light"><head>
+<meta charset="utf-8">
+<meta content="width=1280, height=720, initial-scale=1.0" name="viewport">
+<title>Why PrepAI? - Motivation</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    wine: {
+                        800: '#8B2635',
+                        700: '#A0374F',
+                        900: '#5A1A22',
+                        50: '#FDF2F4',
+                        100: '#FCE7EB'
+                    },
+                    beige: {
+                        100: '#FDFBF7',
+                        200: '#F5E6D3',
+                        300: '#E8D5C4',
+                        400: '#D6C0A8'
+                    }
+                },
+                fontFamily: {
+                    serif: ['Playfair Display', 'serif'],
+                    sans: ['Inter', 'sans-serif'],
+                    academic: ['Lora', 'serif']
+                }
+            }
+        }
+    }
+</script>
+</head>
+<body class="w-[1280px] h-[720px] bg-beige-100 text-gray-800 overflow-hidden relative flex flex-col">
+
+<!-- Top Accent Bar with Title -->
+<div class="w-full h-[140px] bg-wine-800 relative flex items-center px-16 z-20 shadow-md">
+  <!-- Abstract Pattern -->
+  <div class="absolute top-0 right-0 w-[400px] h-full opacity-10 mix-blend-screen overflow-hidden">
+    <svg fill="none" height="100%" viewBox="0 0 400 140" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="350" cy="70" fill="white" r="100"></circle>
+      <circle cx="200" cy="140" fill="white" r="80"></circle>
+    </svg>
+  </div>
+  <div class="flex flex-col z-10">
+    <h1 class="text-4xl font-serif font-bold text-beige-100 mb-1">Why PrepAI?</h1>
+    <div class="flex items-center gap-2">
+      <div class="w-12 h-0.5 bg-beige-200 opacity-60"></div>
+      <p class="text-beige-200 font-sans text-sm font-light tracking-wide uppercase">Personal motivation driven by real-world challenges</p>
+    </div>
+  </div>
+  <!-- Page Number -->
+  <div class="absolute right-16 top-1/2 -translate-y-1/2 text-wine-900 bg-beige-200 w-12 h-12 rounded-full flex items-center justify-center font-serif font-bold text-xl shadow-lg border-2 border-wine-700">
+    04
+  </div>
+</div>
+
+<!-- Main Content Area -->
+<div class="flex-1 flex px-16 py-6 relative flex-col justify-center">
+  <!-- Background Decor -->
+  <div class="absolute bottom-0 right-0 w-[500px] h-[500px] bg-beige-200 rounded-full mix-blend-multiply filter blur-[80px] opacity-40 translate-x-1/3 translate-y-1/3"></div>
+  <div class="absolute top-20 left-0 w-[300px] h-[300px] bg-wine-100 rounded-full mix-blend-multiply filter blur-[60px] opacity-30 -translate-x-1/2"></div>
+
+  <div class="w-full max-w-6xl mx-auto flex flex-col gap-6 z-10">
+
+    <!-- Three Pain Point Cards -->
+    <div class="grid grid-cols-3 gap-6">
+
+      <!-- Card 1: No Structure -->
+      <div class="bg-white rounded-xl shadow-sm border-t-4 border-wine-800 p-6 flex flex-col items-center text-center hover:shadow-md transition-shadow">
+        <div class="w-14 h-14 rounded-full bg-wine-50 text-wine-800 flex items-center justify-center text-2xl mb-4 shrink-0">
+          <i class="fas fa-list-ul"></i>
+        </div>
+        <h2 class="text-lg font-serif font-bold text-wine-800 mb-3">No Structured Agenda</h2>
+        <p class="text-gray-600 font-sans text-sm leading-relaxed">
+          Existing AI tools felt like casual chats rather than professional interviews. They lacked the distinct phases of introduction, core questioning, and wrap-up.
+        </p>
+      </div>
+
+      <!-- Card 2: Inconsistent Behavior -->
+      <div class="bg-white rounded-xl shadow-sm border-t-4 border-wine-800 p-6 flex flex-col items-center text-center hover:shadow-md transition-shadow">
+        <div class="w-14 h-14 rounded-full bg-wine-50 text-wine-800 flex items-center justify-center text-2xl mb-4 shrink-0">
+          <i class="fas fa-robot"></i>
+        </div>
+        <h2 class="text-lg font-serif font-bold text-wine-800 mb-3">Reactive Chat Interfaces</h2>
+        <p class="text-gray-600 font-sans text-sm leading-relaxed">
+          Standard chatbots wait for user input, lacking the pressure and interviewer-led structure of real scenarios.
+        </p>
+      </div>
+
+      <!-- Card 3: Weak Feedback -->
+      <div class="bg-white rounded-xl shadow-sm border-t-4 border-wine-800 p-6 flex flex-col items-center text-center hover:shadow-md transition-shadow">
+        <div class="w-14 h-14 rounded-full bg-wine-50 text-wine-800 flex items-center justify-center text-2xl mb-4 shrink-0">
+          <i class="fas fa-chart-bar"></i>
+        </div>
+        <h2 class="text-lg font-serif font-bold text-wine-800 mb-3">Weak Feedback</h2>
+        <p class="text-gray-600 font-sans text-sm leading-relaxed">
+          Feedback was often generic or overly polite. Candidates missed clear, actionable guidance on soft skills and technical gaps.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Research Question -->
+    <div class="bg-wine-800 rounded-xl p-7 text-center shadow-lg relative overflow-hidden hover:scale-[1.01] transition-transform duration-300">
+      <div class="absolute top-0 left-0 w-32 h-32 bg-wine-700 rounded-full -translate-x-1/2 -translate-y-1/2 opacity-50"></div>
+      <div class="absolute bottom-0 right-0 w-40 h-40 bg-wine-900 rounded-full translate-x-1/3 translate-y-1/3 opacity-50"></div>
+      <div class="absolute top-4 right-8 text-6xl text-wine-700 opacity-20 font-serif italic">?</div>
+      <div class="relative z-10">
+        <h3 class="text-beige-200 font-sans text-sm font-bold tracking-widest uppercase mb-3 opacity-90">Central Research Question</h3>
+        <p class="text-3xl font-serif font-medium text-white leading-snug italic">
+          "To what extent can an AI-led simulation provide <span class="text-beige-300 border-b-2 border-beige-300/30">realistic practice</span> and <span class="text-beige-300 border-b-2 border-beige-300/30">meaningful automated feedback</span>?"
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Footer -->
+<div class="h-12 border-t border-beige-300 flex items-center justify-between px-16 bg-beige-100/80 backdrop-blur-sm z-20">
+  <p class="text-xs font-sans text-gray-500">AI-Driven Video Call System for Job Interview Preparation</p>
+  <p class="text-xs font-sans text-gray-500">Abdelhamid Elgendy</p>
+</div>
+
+</body></html>

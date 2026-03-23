@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=1280, height=720, initial-scale=1.0" name="viewport"/>
+<title>Future Work</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;family=Lora:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        wine: {
+                            800: '#8B2635',
+                            700: '#A0374F',
+                            900: '#5A1A22',
+                            50: '#FDF2F4',
+                            100: '#FCE7EB'
+                        },
+                        beige: {
+                            100: '#FDFBF7',
+                            200: '#F5E6D3',
+                            300: '#E8D5C4',
+                            400: '#D6C0A8',
+                            500: '#C4AB8E'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        academic: ['Lora', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="w-[1280px] h-[720px] bg-beige-100 text-gray-800 overflow-hidden relative flex flex-col">
+<!-- Top Header Bar -->
+<div class="w-full h-[120px] bg-wine-800 relative flex items-center px-16 z-20 shadow-md flex-shrink-0">
+<!-- Abstract Pattern -->
+<div class="absolute top-0 right-0 w-[400px] h-full opacity-10 mix-blend-screen overflow-hidden">
+<svg fill="none" height="100%" viewbox="0 0 400 120" width="100%" xmlns="http://www.w3.org/2000/svg">
+<rect fill="none" height="80" rx="10" stroke="white" stroke-width="2" width="300" x="50" y="20"></rect>
+<circle cx="350" cy="60" fill="white" opacity="0.5" r="40"></circle>
+</svg>
+</div>
+<div class="flex flex-col z-10">
+<h1 class="text-4xl font-serif font-bold text-beige-100 mb-1">Future Work</h1>
+<div class="flex items-center gap-2">
+<div class="w-12 h-0.5 bg-beige-200 opacity-60"></div>
+<p class="text-beige-200 font-sans text-sm font-light tracking-wide uppercase">6.4 Future Improvements &amp; Roadmap</p>
+</div>
+</div>
+<!-- Page Number -->
+<div class="absolute right-16 top-1/2 -translate-y-1/2 text-wine-900 bg-beige-200 w-12 h-12 rounded-full flex items-center justify-center font-serif font-bold text-xl shadow-lg border-2 border-wine-700">
+            17
+        </div>
+</div>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col p-12 relative bg-beige-100 overflow-hidden">
+<!-- Background Decor -->
+<div class="absolute top-0 right-0 w-[500px] h-[500px] bg-beige-200 rounded-full blur-3xl opacity-40 pointer-events-none"></div>
+<div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-wine-800 rounded-full blur-[100px] opacity-5 pointer-events-none"></div>
+
+<!-- Intro Text -->
+<div class="mb-6 relative z-10">
+<p class="font-sans text-gray-700 text-base leading-relaxed max-w-4xl">
+Future improvements that would most increase realism and usefulness:
+</p>
+</div>
+
+<!-- Future Work Items Grid -->
+<div class="grid grid-cols-1 gap-4 relative z-10 flex-1">
+<!-- Item 1 -->
+<div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-wine-800 hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-wine-50 text-wine-800 flex items-center justify-center text-sm font-bold flex-shrink-0 mt-0.5">
+<i class="fas fa-file-contract"></i>
+</div>
+<div>
+<h3 class="text-lg font-bold text-wine-900 font-serif mb-1">Resume/CV Assessment Assistant</h3>
+<p class="text-sm text-gray-600 font-sans leading-relaxed">
+Adding a 3rd AI assistant created for assessment of resume or CV to add more of a complete tutoring experience — by incorporating 1-2 questions about the user's resume into the interview question list.
+</p>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-wine-800 hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-wine-50 text-wine-800 flex items-center justify-center text-sm font-bold flex-shrink-0 mt-0.5">
+<i class="fas fa-coins"></i>
+</div>
+<div>
+<h3 class="text-lg font-bold text-wine-900 font-serif mb-1">Subscription &amp; Credits System</h3>
+<p class="text-sm text-gray-600 font-sans leading-relaxed">
+Adding subscription tiers for users or credits-based access to enable monetization and sustainable operation.
+</p>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-wine-800 hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-wine-50 text-wine-800 flex items-center justify-center text-sm font-bold flex-shrink-0 mt-0.5">
+<i class="fas fa-robot"></i>
+</div>
+<div>
+<h3 class="text-lg font-bold text-wine-900 font-serif mb-1">Human-like AI Avatar</h3>
+<p class="text-sm text-gray-600 font-sans leading-relaxed">
+Configuring a better, more human-like AI avatar to enhance immersion and realism (resource-intensive, higher cost).
+</p>
+</div>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-wine-800 hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-wine-50 text-wine-800 flex items-center justify-center text-sm font-bold flex-shrink-0 mt-0.5">
+<i class="fas fa-building"></i>
+</div>
+<div>
+<h3 class="text-lg font-bold text-wine-900 font-serif mb-1">B2B Hiring Service</h3>
+<p class="text-sm text-gray-600 font-sans leading-relaxed">
+Develop a service for companies to assist with hiring candidate screening (1st screening phase) — opening an enterprise market channel.
+</p>
+</div>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-wine-700 hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-wine-50 text-wine-700 flex items-center justify-center text-sm font-bold flex-shrink-0 mt-0.5">
+<i class="fas fa-chart-line"></i>
+</div>
+<div>
+<h3 class="text-lg font-bold text-wine-900 font-serif mb-1">B2C Expansion with Monetization</h3>
+<p class="text-sm text-gray-600 font-sans leading-relaxed">
+Launch a B2C version with credits/subscription tiers for users to practice for their interviews — enabling diverse revenue streams from individual practitioners.
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Footer -->
+<div class="h-12 border-t border-beige-300 flex items-center justify-between px-16 bg-beige-100/80 backdrop-blur-sm z-20 flex-shrink-0">
+<p class="text-xs font-sans text-gray-500">AI-Driven Video Call System for Job Interview Preparation</p>
+<p class="text-xs font-sans text-gray-500">Abdelhamid Elgendy</p>
+</div>
+</body>
+</html>

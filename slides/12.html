@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=1280, height=720, initial-scale=1.0" name="viewport"/>
+<title>Evaluation Results</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;family=Lora:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script defer src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        wine: {
+                            800: '#8B2635',
+                            700: '#A0374F',
+                            900: '#5A1A22',
+                            50: '#FDF2F4',
+                            100: '#FCE7EB',
+                            200: '#F8D3D9'
+                        },
+                        beige: {
+                            100: '#FDFBF7',
+                            200: '#F5E6D3',
+                            300: '#E8D5C4',
+                            400: '#D6C0A8',
+                            500: '#C4AB8E'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        academic: ['Lora', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="w-[1280px] h-[720px] bg-beige-100 text-gray-800 overflow-hidden relative flex flex-col">
+<!-- Top Header Bar -->
+<div class="w-full h-[120px] bg-wine-800 relative flex items-center px-16 z-20 shadow-md">
+<!-- Abstract Pattern -->
+<div class="absolute top-0 right-0 w-[400px] h-full opacity-10 mix-blend-screen overflow-hidden">
+<svg fill="none" height="100%" viewbox="0 0 400 120" width="100%" xmlns="http://www.w3.org/2000/svg">
+<rect fill="white" height="20" opacity="0.6" width="20" x="50" y="30"></rect>
+<rect fill="white" height="20" opacity="0.4" width="20" x="90" y="70"></rect>
+<rect fill="white" height="20" opacity="0.6" width="20" x="130" y="30"></rect>
+<rect fill="white" height="20" opacity="0.4" width="20" x="170" y="70"></rect>
+<path d="M250 120 L 400 0" stroke="white" stroke-width="2"></path>
+<path d="M280 120 L 430 0" stroke="white" stroke-width="2"></path>
+</svg>
+</div>
+<div class="flex flex-col z-10">
+<h1 class="text-4xl font-serif font-bold text-beige-100 mb-1">Evaluation Results</h1>
+<div class="flex items-center gap-2">
+<div class="w-12 h-0.5 bg-beige-200 opacity-60"></div>
+<p class="text-beige-200 font-sans text-sm font-light tracking-wide uppercase">Usability Test Scores (n=5)</p>
+</div>
+</div>
+<!-- Page Number -->
+<div class="absolute right-16 top-1/2 -translate-y-1/2 text-wine-900 bg-beige-200 w-12 h-12 rounded-full flex items-center justify-center font-serif font-bold text-xl shadow-lg border-2 border-wine-700">
+            12
+        </div>
+</div>
+<!-- Main Content Area -->
+<div class="flex-1 flex p-12 gap-12 relative bg-beige-100">
+<!-- Background Decor -->
+<div class="absolute bottom-0 left-0 w-[600px] h-[600px] bg-wine-50 rounded-full mix-blend-multiply filter blur-[80px] opacity-60 -translate-x-1/3 translate-y-1/3"></div>
+<!-- Left Column: Radar Chart & Summary -->
+<div class="w-5/12 flex flex-col justify-center relative z-10">
+<div class="bg-white p-6 rounded-2xl shadow-lg border border-beige-300">
+<h3 class="text-xl font-serif font-bold text-wine-900 mb-4 text-center">Performance Overview</h3>
+<div class="relative h-[300px] w-full">
+<canvas id="evaluationChart"></canvas>
+</div>
+<div class="mt-6 p-4 bg-beige-100 rounded-lg border-l-4 border-wine-800">
+<p class="text-sm font-sans text-gray-700 italic leading-relaxed">
+                        "Participants found the system highly structured and usable, with latency remaining well within acceptable limits for a natural conversation."
+                    </p>
+</div>
+</div>
+</div>
+<!-- Right Column: Detailed Metrics -->
+<div class="w-7/12 flex flex-col justify-center space-y-5 relative z-10">
+<!-- Metric 1 -->
+<div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-wine-800 flex items-center gap-5 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-full bg-wine-50 text-wine-800 flex items-center justify-center text-xl shrink-0">
+<i class="fas fa-list-check"></i>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-end mb-2">
+<h4 class="font-serif font-bold text-gray-800 text-lg">Structure / Agenda</h4>
+<span class="font-sans font-bold text-wine-800 text-xl">5.0 <span class="text-gray-400 text-sm font-normal">/ 5</span></span>
+</div>
+<div class="w-full h-3 bg-gray-100 rounded-full overflow-hidden">
+<div class="h-full bg-wine-800 rounded-full" style="width: 100%"></div>
+</div>
+</div>
+</div>
+<!-- Metric 2 -->
+<div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-wine-800 flex items-center gap-5 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-full bg-wine-50 text-wine-800 flex items-center justify-center text-xl shrink-0">
+<i class="fas fa-hand-pointer"></i>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-end mb-2">
+<h4 class="font-serif font-bold text-gray-800 text-lg">Usability</h4>
+<span class="font-sans font-bold text-wine-800 text-xl">5.0 <span class="text-gray-400 text-sm font-normal">/ 5</span></span>
+</div>
+<div class="w-full h-3 bg-gray-100 rounded-full overflow-hidden">
+<div class="h-full bg-wine-800 rounded-full" style="width: 100%"></div>
+</div>
+</div>
+</div>
+<!-- Metric 3 -->
+<div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-wine-800 flex items-center gap-5 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-full bg-wine-50 text-wine-800 flex items-center justify-center text-xl shrink-0">
+<i class="fas fa-bolt"></i>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-end mb-2">
+<h4 class="font-serif font-bold text-gray-800 text-lg">Latency Acceptance</h4>
+<span class="font-sans font-bold text-wine-800 text-xl">5.0 <span class="text-gray-400 text-sm font-normal">/ 5</span></span>
+</div>
+<div class="w-full h-3 bg-gray-100 rounded-full overflow-hidden">
+<div class="h-full bg-wine-800 rounded-full" style="width: 100%"></div>
+</div>
+</div>
+</div>
+<!-- Metric 4 -->
+<div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-wine-700 flex items-center gap-5 hover:shadow-md transition-shadow opacity-90">
+<div class="w-12 h-12 rounded-full bg-wine-50 text-wine-700 flex items-center justify-center text-xl shrink-0">
+<i class="fas fa-user-check"></i>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-end mb-2">
+<h4 class="font-serif font-bold text-gray-800 text-lg">Realism</h4>
+<span class="font-sans font-bold text-wine-700 text-xl">4.0 <span class="text-gray-400 text-sm font-normal">/ 5</span></span>
+</div>
+<div class="w-full h-3 bg-gray-100 rounded-full overflow-hidden">
+<div class="h-full bg-wine-700 rounded-full" style="width: 80%"></div>
+</div>
+</div>
+</div>
+<!-- Metric 5 -->
+<div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-wine-700 flex items-center gap-5 hover:shadow-md transition-shadow opacity-90">
+<div class="w-12 h-12 rounded-full bg-wine-50 text-wine-700 flex items-center justify-center text-xl shrink-0">
+<i class="fas fa-comment-dots"></i>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-end mb-2">
+<h4 class="font-serif font-bold text-gray-800 text-lg">Feedback Usefulness</h4>
+<span class="font-sans font-bold text-wine-700 text-xl">4.0 <span class="text-gray-400 text-sm font-normal">/ 5</span></span>
+</div>
+<div class="w-full h-3 bg-gray-100 rounded-full overflow-hidden">
+<div class="h-full bg-wine-700 rounded-full" style="width: 80%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<div class="h-12 border-t border-beige-300 flex items-center justify-between px-16 bg-beige-100/80 backdrop-blur-sm z-20">
+<p class="text-xs font-sans text-gray-500">AI-Driven Video Call System for Job Interview Preparation</p>
+<p class="text-xs font-sans text-gray-500">Abdelhamid Elgendy</p>
+</div>
+<script>
+    window.addEventListener('DOMContentLoaded', () => {
+    if (typeof Chart === 'undefined') {
+        return;
+    }
+
+    // Chart Configuration
+    const ctx = document.getElementById('evaluationChart').getContext('2d');
+    const evaluationChart = new Chart(ctx, {
+            type: 'radar',
+            data: {
+                labels: ['Structure', 'Usability', 'Latency', 'Realism', 'Feedback'],
+                datasets: [{
+                    label: 'User Ratings (Avg)',
+                    data: [5, 5, 5, 4, 4],
+                    backgroundColor: 'rgba(139, 38, 53, 0.2)',
+                    borderColor: '#8B2635',
+                    pointBackgroundColor: '#8B2635',
+                    pointBorderColor: '#fff',
+                    pointHoverBackgroundColor: '#fff',
+                    pointHoverBorderColor: '#8B2635',
+                    borderWidth: 2
+                }]
+            },
+            options: {
+                scales: {
+                    r: {
+                        min: 0,
+                        max: 5,
+                        beginAtZero: true,
+                        angleLines: {
+                            color: '#E8D5C4'
+                        },
+                        grid: {
+                            color: '#E8D5C4'
+                        },
+                        pointLabels: {
+                            font: {
+                                family: 'Inter',
+                                size: 12,
+                                weight: 'bold'
+                            },
+                            color: '#5A1A22'
+                        },
+                        ticks: {
+                            backdropColor: 'transparent',
+                            color: '#8B2635',
+                            stepSize: 1,
+                            font: {
+                                size: 10
+                            }
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                },
+                maintainAspectRatio: false,
+                responsive: true
+            }
+        });
+        });
+    </script>
+</body>
+</html>

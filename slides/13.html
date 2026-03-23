@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=1280, height=720, initial-scale=1.0" name="viewport"/>
+<title>Limitations &amp; Challenges</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;family=Lora:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        wine: {
+                            800: '#8B2635',
+                            700: '#A0374F',
+                            900: '#5A1A22',
+                            50: '#FDF2F4',
+                            100: '#FCE7EB'
+                        },
+                        beige: {
+                            100: '#FDFBF7',
+                            200: '#F5E6D3',
+                            300: '#E8D5C4',
+                            400: '#D6C0A8'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        academic: ['Lora', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="w-[1280px] h-[720px] bg-beige-100 text-gray-800 overflow-hidden relative flex flex-col">
+<!-- Top Accent Bar with Title -->
+<div class="w-full h-[140px] bg-wine-800 relative flex items-center px-16 z-20 shadow-md">
+<!-- Abstract Pattern -->
+<div class="absolute top-0 right-0 w-[400px] h-full opacity-10 mix-blend-screen overflow-hidden">
+<svg fill="none" height="100%" viewbox="0 0 400 140" width="100%" xmlns="http://www.w3.org/2000/svg">
+<circle cx="350" cy="70" fill="white" r="100"></circle>
+<circle cx="200" cy="140" fill="white" r="80"></circle>
+</svg>
+</div>
+<div class="flex flex-col z-10">
+<h1 class="text-4xl font-serif font-bold text-beige-100 mb-1">Limitations &amp; Challenges</h1>
+<div class="flex items-center gap-2">
+<div class="w-12 h-0.5 bg-beige-200 opacity-60"></div>
+<p class="text-beige-200 font-sans text-sm font-light tracking-wide uppercase">Constraints &amp; Ethical Considerations</p>
+</div>
+</div>
+<!-- Page Number -->
+<div class="absolute right-16 top-1/2 -translate-y-1/2 text-wine-900 bg-beige-200 w-12 h-12 rounded-full flex items-center justify-center font-serif font-bold text-xl shadow-lg border-2 border-wine-700">
+            13
+        </div>
+</div>
+<!-- Main Content Area -->
+<div class="flex-1 flex p-12 relative">
+<!-- Background Decor -->
+<div class="absolute bottom-0 right-0 w-[500px] h-[500px] bg-beige-200 rounded-full mix-blend-multiply filter blur-[80px] opacity-40 translate-x-1/3 translate-y-1/3"></div>
+<div class="w-full max-w-6xl mx-auto flex gap-10 z-10">
+<!-- Left Column: Technical & Methodological -->
+<div class="flex-1 flex flex-col gap-5">
+<h2 class="text-2xl font-serif font-bold text-wine-800 mb-2 border-b-2 border-wine-100 pb-2 inline-block w-fit">Technical &amp; Methodological Constraints</h2>
+<!-- Point 1: API Volatility -->
+<div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-gray-400 hover:border-wine-700 transition-colors group">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-gray-100 text-gray-500 group-hover:bg-wine-50 group-hover:text-wine-800 flex items-center justify-center text-lg shrink-0 transition-colors">
+<i class="fas fa-network-wired"></i>
+</div>
+<div>
+<h3 class="text-lg font-bold text-gray-900 font-serif mb-1 group-hover:text-wine-800 transition-colors">API Volatility</h3>
+<p class="text-gray-600 font-sans text-sm leading-relaxed">
+                                Vapi &amp; Gemini services changed frequently during development. This required constant reconfiguration and codebase updates to maintain stability.
+                            </p>
+</div>
+</div>
+</div>
+<!-- Point 2: Keeping AI On Track -->
+<div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-gray-400 hover:border-wine-700 transition-colors group">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-gray-100 text-gray-500 group-hover:bg-wine-50 group-hover:text-wine-800 flex items-center justify-center text-lg shrink-0 transition-colors">
+<i class="fas fa-code-branch"></i>
+</div>
+<div>
+<h3 class="text-lg font-bold text-gray-900 font-serif mb-1 group-hover:text-wine-800 transition-colors">Keeping AI On Track</h3>
+<p class="text-gray-600 font-sans text-sm leading-relaxed">
+                                Prompt engineering was critical to force the LLM to follow the agenda. Preventing "hallucinations" or off-topic drifts mid-conversation was a constant battle.
+                            </p>
+</div>
+</div>
+</div>
+<!-- Point 3: STT/TTS -->
+<div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-gray-400 hover:border-wine-700 transition-colors group">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-gray-100 text-gray-500 group-hover:bg-wine-50 group-hover:text-wine-800 flex items-center justify-center text-lg shrink-0 transition-colors">
+<i class="fas fa-microphone-lines-slash"></i>
+</div>
+<div>
+<h3 class="text-lg font-bold text-gray-900 font-serif mb-1 group-hover:text-wine-800 transition-colors">Speech Processing Variability</h3>
+<p class="text-gray-600 font-sans text-sm leading-relaxed">
+                                Performance degrades with heavy accents or poor audio quality. STT/TTS models may misinterpret technical terms or nuanced pronunciation.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Ethical & Critical Risks -->
+<div class="flex-1 flex flex-col gap-5">
+<h2 class="text-2xl font-serif font-bold text-wine-800 mb-2 border-b-2 border-wine-100 pb-2 inline-block w-fit">Ethical &amp; Critical Risks</h2>
+<!-- Point 4: Bias -->
+<div class="bg-wine-50 p-6 rounded-xl shadow-md border-l-4 border-wine-800 hover:shadow-lg transition-shadow relative overflow-hidden">
+<div class="absolute right-0 top-0 w-24 h-24 bg-wine-100 rounded-full -translate-y-1/2 translate-x-1/2 opacity-50"></div>
+<div class="flex items-start gap-4 relative z-10">
+<div class="w-12 h-12 rounded-full bg-wine-800 text-white flex items-center justify-center text-xl shrink-0 shadow-sm animate-pulse">
+<i class="fas fa-triangle-exclamation"></i>
+</div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<h3 class="text-lg font-bold text-wine-900 font-serif">Algorithmic Bias</h3>
+<span class="bg-wine-200 text-wine-900 text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider">Critical</span>
+</div>
+<p class="text-gray-700 font-sans text-sm leading-relaxed">
+                                LLMs may inherently favor native speakers or standard dialects. Automated assessments carry a risk of penalizing diverse communication styles unfairly.
+                            </p>
+</div>
+</div>
+</div>
+<!-- Point 5: Privacy -->
+<div class="bg-wine-50 p-6 rounded-xl shadow-md border-l-4 border-wine-800 hover:shadow-lg transition-shadow relative overflow-hidden">
+<div class="absolute right-0 top-0 w-24 h-24 bg-wine-100 rounded-full -translate-y-1/2 translate-x-1/2 opacity-50"></div>
+<div class="flex items-start gap-4 relative z-10">
+<div class="w-12 h-12 rounded-full bg-wine-800 text-white flex items-center justify-center text-xl shrink-0 shadow-sm">
+<i class="fas fa-user-shield"></i>
+</div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<h3 class="text-lg font-bold text-wine-900 font-serif">Privacy &amp; Data Security</h3>
+<span class="bg-wine-200 text-wine-900 text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider">High Priority</span>
+</div>
+<p class="text-gray-700 font-sans text-sm leading-relaxed">
+                                Handling voice recordings and personal career data requires strict adherence to GDPR. Current prototype needs enhanced retention policies and user controls.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<div class="h-12 border-t border-beige-300 flex items-center justify-between px-16 bg-beige-100/80 backdrop-blur-sm z-20">
+<p class="text-xs font-sans text-gray-500">AI-Driven Video Call System for Job Interview Preparation</p>
+<p class="text-xs font-sans text-gray-500">Abdelhamid Elgendy</p>
+</div>
+</body>
+</html>

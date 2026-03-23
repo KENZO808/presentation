@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=1280, height=720, initial-scale=1.0" name="viewport"/>
+<title>Question Generation with Gemini</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          wine: {
+            800: '#8B2635',
+            700: '#A0374F',
+            900: '#5A1A22',
+            50: '#FDF2F4',
+            100: '#FCE7EB',
+            200: '#F8D3D9'
+          },
+          beige: {
+            100: '#FDFBF7',
+            200: '#F5E6D3',
+            300: '#E8D5C4',
+            400: '#D6C0A8',
+            500: '#C4AB8E'
+          }
+        },
+        fontFamily: {
+          serif: ['Playfair Display', 'serif'],
+          sans: ['Inter', 'sans-serif'],
+          academic: ['Lora', 'serif']
+        }
+      }
+    }
+  }
+</script>
+</head>
+<body class="w-[1280px] h-[720px] bg-beige-100 text-gray-800 overflow-hidden relative flex flex-col">
+<!-- Top Header Bar -->
+<div class="w-full h-[120px] bg-wine-800 relative flex items-center px-16 z-20 shadow-md">
+  <div class="absolute top-0 right-0 w-[400px] h-full opacity-10 mix-blend-screen overflow-hidden">
+    <svg fill="none" height="100%" viewBox="0 0 400 120" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <path d="M50 60 Q 150 10 250 60 T 450 60" fill="none" stroke="white" stroke-width="2"></path>
+      <circle cx="100" cy="90" fill="white" opacity="0.4" r="10"></circle>
+      <circle cx="300" cy="30" fill="white" opacity="0.6" r="15"></circle>
+    </svg>
+  </div>
+  <div class="flex flex-col z-10">
+    <h1 class="text-4xl font-serif font-bold text-beige-100 mb-1">Question Generation with Gemini</h1>
+    <div class="flex items-center gap-2">
+      <div class="w-12 h-0.5 bg-beige-200 opacity-60"></div>
+      <p class="text-beige-200 font-sans text-sm font-light tracking-wide uppercase">AI-Driven Content Creation Process</p>
+    </div>
+  </div>
+  <div class="absolute right-16 top-1/2 -translate-y-1/2 text-wine-900 bg-beige-200 w-12 h-12 rounded-full flex items-center justify-center font-serif font-bold text-xl shadow-lg border-2 border-wine-700">
+    09
+  </div>
+</div>
+
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col justify-center items-center px-10 relative bg-beige-100">
+  <div class="flex justify-between items-start w-full max-w-6xl z-10 gap-4 mt-8">
+    <div class="flex-1 flex flex-col items-center group cursor-default">
+      <div class="w-20 h-20 rounded-full bg-white border-2 border-wine-800 shadow-md flex items-center justify-center text-2xl text-wine-800 mb-6 relative z-10 group-hover:bg-wine-800 group-hover:text-white transition-all duration-300 group-hover:scale-110">
+        <i class="fas fa-clipboard-list"></i>
+        <div class="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-wine-200 border border-wine-800 flex items-center justify-center text-xs font-bold text-wine-900">1</div>
+      </div>
+      <div class="text-center px-2">
+        <h3 class="text-lg font-serif font-bold text-wine-900 mb-2 group-hover:text-wine-700 transition-colors">Collect Parameters</h3>
+        <p class="text-xs font-sans text-gray-600 leading-relaxed">Gather role, level, &amp; type via Interview Generator</p>
+      </div>
+    </div>
+
+    <div class="pt-8 text-wine-300"><i class="fas fa-chevron-right"></i></div>
+
+    <div class="flex-1 flex flex-col items-center group cursor-default">
+      <div class="w-20 h-20 rounded-full bg-white border-2 border-wine-800 shadow-md flex items-center justify-center text-2xl text-wine-800 mb-6 relative z-10 group-hover:bg-wine-800 group-hover:text-white transition-all duration-300 group-hover:scale-110">
+        <i class="fas fa-terminal"></i>
+        <div class="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-wine-200 border border-wine-800 flex items-center justify-center text-xs font-bold text-wine-900">2</div>
+      </div>
+      <div class="text-center px-2">
+        <h3 class="text-lg font-serif font-bold text-wine-900 mb-2 group-hover:text-wine-700 transition-colors">Build Prompt</h3>
+        <p class="text-xs font-sans text-gray-600 leading-relaxed">Backend constructs tailored prompt context</p>
+      </div>
+    </div>
+
+    <div class="pt-8 text-wine-300"><i class="fas fa-chevron-right"></i></div>
+
+    <div class="flex-1 flex flex-col items-center group cursor-default">
+      <div class="w-20 h-20 rounded-full bg-white border-2 border-wine-800 shadow-md flex items-center justify-center text-2xl text-wine-800 mb-6 relative z-10 group-hover:bg-wine-800 group-hover:text-white transition-all duration-300 group-hover:scale-110">
+        <i class="fas fa-robot"></i>
+        <div class="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-wine-200 border border-wine-800 flex items-center justify-center text-xs font-bold text-wine-900">3</div>
+      </div>
+      <div class="text-center px-2">
+        <h3 class="text-lg font-serif font-bold text-wine-900 mb-2 group-hover:text-wine-700 transition-colors">Generate List</h3>
+        <p class="text-xs font-sans text-gray-600 leading-relaxed">Gemini generates specific questions list</p>
+      </div>
+    </div>
+
+    <div class="pt-8 text-wine-300"><i class="fas fa-chevron-right"></i></div>
+
+    <div class="flex-1 flex flex-col items-center group cursor-default">
+      <div class="w-20 h-20 rounded-full bg-white border-2 border-wine-800 shadow-md flex items-center justify-center text-2xl text-wine-800 mb-6 relative z-10 group-hover:bg-wine-800 group-hover:text-white transition-all duration-300 group-hover:scale-110">
+        <i class="fas fa-code"></i>
+        <div class="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-wine-200 border border-wine-800 flex items-center justify-center text-xs font-bold text-wine-900">4</div>
+      </div>
+      <div class="text-center px-2">
+        <h3 class="text-lg font-serif font-bold text-wine-900 mb-2 group-hover:text-wine-700 transition-colors">Parse &amp; Store</h3>
+        <p class="text-xs font-sans text-gray-600 leading-relaxed">Format JSON and save to Firestore</p>
+      </div>
+    </div>
+
+    <div class="pt-8 text-wine-300"><i class="fas fa-chevron-right"></i></div>
+
+    <div class="flex-1 flex flex-col items-center group cursor-default">
+      <div class="w-20 h-20 rounded-full bg-white border-2 border-wine-800 shadow-md flex items-center justify-center text-2xl text-wine-800 mb-6 relative z-10 group-hover:bg-wine-800 group-hover:text-white transition-all duration-300 group-hover:scale-110">
+        <i class="fas fa-link"></i>
+        <div class="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-wine-200 border border-wine-800 flex items-center justify-center text-xs font-bold text-wine-900">5</div>
+      </div>
+      <div class="text-center px-2">
+        <h3 class="text-lg font-serif font-bold text-wine-900 mb-2 group-hover:text-wine-700 transition-colors">Attach Session</h3>
+        <p class="text-xs font-sans text-gray-600 leading-relaxed">Link questions to interview session</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-16 w-full max-w-4xl bg-white border-l-4 border-wine-800 shadow-sm p-4 rounded-r-lg flex items-center gap-4">
+    <div class="w-10 h-10 rounded-full bg-wine-50 flex items-center justify-center text-wine-800 text-lg">
+      <i class="fas fa-lightbulb"></i>
+    </div>
+    <div>
+      <p class="text-sm font-sans text-gray-700"><span class="font-bold text-wine-900">Key Insight:</span> This multi-step pipeline ensures that every interview is unique and directly relevant to the user's specific career goals, moving beyond generic question banks.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<div class="h-12 border-t border-beige-300 flex items-center justify-between px-16 bg-beige-100/80 backdrop-blur-sm z-20">
+  <p class="text-xs font-sans text-gray-500">AI-Driven Video Call System for Job Interview Preparation</p>
+  <p class="text-xs font-sans text-gray-500">Abdelhamid Elgendy</p>
+</div>
+</body>
+</html>

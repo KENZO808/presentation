@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=1280, height=720, initial-scale=1.0" name="viewport"/>
+<title>Answering the Research Question - Conclusion</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;family=Lora:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    wine: {
+                        800: '#8B2635',
+                        700: '#A0374F',
+                        900: '#5A1A22',
+                        50: '#FDF2F4',
+                        100: '#FCE7EB',
+                        200: '#F8D3D9'
+                    },
+                    beige: {
+                        100: '#FDFBF7',
+                        200: '#F5E6D3',
+                        300: '#E8D5C4',
+                        400: '#D6C0A8',
+                        500: '#C4AB8E'
+                    }
+                },
+                fontFamily: {
+                    serif: ['Playfair Display', 'serif'],
+                    sans: ['Inter', 'sans-serif'],
+                    academic: ['Lora', 'serif']
+                }
+            }
+        }
+    }
+</script>
+</head>
+<body class="w-[1280px] h-[720px] bg-beige-100 text-gray-800 overflow-hidden relative flex flex-col">
+
+<!-- Top Header Bar -->
+<div class="w-full h-[120px] bg-wine-800 relative flex items-center px-16 z-20 shadow-md flex-shrink-0">
+    <div class="absolute top-0 right-0 w-[400px] h-full opacity-10 mix-blend-screen overflow-hidden">
+        <svg fill="none" height="100%" viewBox="0 0 400 120" width="100%" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 60 Q 150 10 250 60 T 450 60" fill="none" stroke="white" stroke-width="2"></path>
+            <circle cx="100" cy="90" fill="white" opacity="0.4" r="10"></circle>
+            <circle cx="300" cy="30" fill="white" opacity="0.6" r="15"></circle>
+        </svg>
+    </div>
+    <div class="flex flex-col z-10">
+        <h1 class="text-4xl font-serif font-bold text-beige-100 mb-1">Answering the Research Question</h1>
+        <div class="flex items-center gap-2">
+            <div class="w-12 h-0.5 bg-beige-200 opacity-60"></div>
+            <p class="text-beige-200 font-sans text-sm font-light tracking-wide uppercase">Conclusion &amp; Key Takeaways</p>
+        </div>
+    </div>
+    <div class="absolute right-16 top-1/2 -translate-y-1/2 text-wine-900 bg-beige-200 w-12 h-12 rounded-full flex items-center justify-center font-serif font-bold text-xl shadow-lg border-2 border-wine-700">
+        14
+    </div>
+</div>
+
+<!-- Main Content -->
+<div class="flex-1 flex flex-col px-16 py-8 gap-6 relative bg-beige-100 overflow-hidden">
+    <!-- Background decor -->
+    <div class="absolute bottom-0 right-0 w-[400px] h-[400px] bg-wine-50 rounded-full mix-blend-multiply filter blur-[80px] opacity-50 translate-x-1/3 translate-y-1/3 pointer-events-none"></div>
+
+    <!-- Research Question Box -->
+    <div class="bg-white border-l-8 border-wine-800 px-8 py-5 rounded-r-xl shadow-sm relative z-10">
+        <span class="text-[10px] font-sans font-bold text-wine-700 uppercase tracking-widest block mb-1">The Core Question</span>
+        <p class="font-academic italic text-gray-700 text-lg leading-snug">
+            "To what extent can an AI-driven, interviewer-led simulation provide realistic job interview practice and automated feedback that could be helpful for different kinds of job seekers?"
+        </p>
+    </div>
+
+    <!-- Verdict -->
+    <div class="text-center relative z-10 px-8">
+        <span class="inline-block bg-wine-800 text-beige-100 text-xs font-sans font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-3">The Verdict</span>
+        <p class="font-sans text-gray-700 text-base leading-relaxed max-w-4xl mx-auto">
+            <strong class="text-wine-900">PrepAI demonstrates that AI can simulate interviews to a meaningful extent</strong> — successfully structuring dialogue, adapting questions to the user's role, and delivering actionable feedback. While highly effective as a coaching tool, further refinement is needed to achieve full human-level realism.
+        </p>
+    </div>
+
+    <!-- Takeaways -->
+    <div class="grid grid-cols-3 gap-6 relative z-10 mt-auto">
+        <!-- Card 1 -->
+        <div class="bg-white rounded-xl border-t-4 border-wine-800 p-6 flex flex-col items-center text-center shadow-sm hover:-translate-y-1 hover:shadow-md transition-all duration-300">
+            <div class="w-12 h-12 rounded-full bg-wine-50 text-wine-800 flex items-center justify-center text-xl mb-4">
+                <i class="fas fa-check"></i>
+            </div>
+            <h3 class="font-serif font-bold text-gray-900 text-lg mb-2">Feasible MVP</h3>
+            <p class="font-sans text-gray-600 text-sm leading-relaxed">Successfully built a functional, end-to-end interview simulation system within 3 months.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="bg-white rounded-xl border-t-4 border-wine-800 p-6 flex flex-col items-center text-center shadow-sm hover:-translate-y-1 hover:shadow-md transition-all duration-300">
+            <div class="w-12 h-12 rounded-full bg-wine-50 text-wine-800 flex items-center justify-center text-xl mb-4">
+                <i class="fas fa-check"></i>
+            </div>
+            <h3 class="font-serif font-bold text-gray-900 text-lg mb-2">High Usability</h3>
+            <p class="font-sans text-gray-600 text-sm leading-relaxed">Users rated usability and structure 5/5, validating the intuitive design.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="bg-white rounded-xl border-t-4 border-wine-800 p-6 flex flex-col items-center text-center shadow-sm hover:-translate-y-1 hover:shadow-md transition-all duration-300">
+            <div class="w-12 h-12 rounded-full bg-wine-50 text-wine-800 flex items-center justify-center text-xl mb-4">
+                <i class="fas fa-check"></i>
+            </div>
+            <h3 class="font-serif font-bold text-gray-900 text-lg mb-2">Meaningful Feedback</h3>
+            <p class="font-sans text-gray-600 text-sm leading-relaxed">Automated analysis provided actionable insights beyond simple correctness.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<div class="h-12 border-t border-beige-300 flex items-center justify-between px-16 bg-beige-100/80 backdrop-blur-sm z-20 flex-shrink-0">
+    <p class="text-xs font-sans text-gray-500">AI-Driven Video Call System for Job Interview Preparation</p>
+    <p class="text-xs font-sans text-gray-500">Abdelhamid Elgendy</p>
+</div>
+
+</body>
+</html>
